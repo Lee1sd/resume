@@ -9,13 +9,13 @@
 
 [![Email](https://img.shields.io/badge/Email-goenhee02%40gmail.com-316B68?style=flat-square)](mailto:goenhee02@gmail.com)
 
-[프로젝트](#projects) · [기술](#skills) · [교육 및 수상](#education) · [자격증](#certifications)
+[프로젝트](#projects) · [기술](#skills) · [인턴 경험](#experience) · [교육 및 수상](#education) · [자격증](#certifications)
 
 </div>
 
 ## Projects
 
-### 01　GrimGate · 공포 방탈출 예약 플랫폼
+### 01　[GrimGate](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team9_BE) · 공포 방탈출 예약 플랫폼
 
 **2026.05 – 06**　/　4인 팀 · 팀장 및 백엔드　/　**데브코스 최우수팀**
 
@@ -25,23 +25,22 @@
 
 `Java` `Spring Boot` `Spring Data JPA` `MySQL`
 
-| 관심사 | 직접 맡은 작업 |
-| :--- | :--- |
-| 조회 성능 | 마이페이지 후기 조회에서 N+1 문제를 확인하고 Fetch Join을 적용해 SQL 실행 횟수를 **30회 이상에서 5회로** 줄였습니다. |
-| 접근 권한 | 사업자가 본인 지점의 테마만 수정·삭제할 수 있도록 소속 지점을 검증했습니다. |
-| API 설계 | 상세 화면에서 지점 ID를 바로 얻기 어려워 프론트엔드 담당자와 테마 ID로 위치를 조회하는 방식을 협의했습니다. |
+- 테마·리뷰 CRUD API 개발 및 사업자별 수정·삭제 권한 검증
+- Fetch Join으로 마이페이지 후기 조회 SQL 실행 횟수 **30회 이상 → 5회**로 감소
+- AWS EC2 배포 및 GitHub Actions 기반 자동 배포 구축
 
-### 02　Career Dungeon · AI 모의 면접 서비스
+### 02　[Career Dungeon](https://github.com/Lee1sd/INT2_Team3_Vibe_BE) · AI 모의 면접 서비스
 
 **2026.07**　/　4인 팀 · 백엔드　/　인턴 프로젝트
 
-업로드한 이력서를 바탕으로 면접 질문을 받고 답변에 대한 평가를 확인하는 서비스입니다.
-<img width="1919" height="821" alt="image16" src="https://github.com/user-attachments/assets/af54775a-d51d-4c4e-a528-0e5b86f0f487" />
+이력서 기반 맞춤형 질문에 신뢰도 게이지와 면접관 해금 등 게임화 요소를 결합한 AI 모의 면접 서비스입니다.
+
+<img width="1919" height="1079" alt="image3" src="https://github.com/user-attachments/assets/ad7c22a8-7bae-45ee-abf5-5cc3d6d7ca73" />
 
 `Java 17` `Spring Boot` `PDFBox` `Flyway`
 
-- **비동기 처리** — 이력서를 업로드하면 처리 중 상태로 저장하고, PDF 텍스트 추출은 별도 작업으로 분리했습니다.
-- **삭제 정책** — 삭제한 이력서 ID로 면접 생성을 요청하는 사례를 팀에 공유했습니다. 면접 담당자와 삭제되지 않은 본인 이력서만 조회하도록 검증 기준을 정했습니다.
+- 이력서 업로드·목록 조회 API 개발 및 PDF 텍스트 추출 비동기 처리
+- 면접 담당자와 삭제된 이력서의 사용을 막는 검증 기준 수립
 
 ### 03　MoIt · 스터디 및 프로젝트 팀원 모집
 
@@ -53,19 +52,18 @@
 
 `Java` `Spring Boot` `Spring Data JPA` `MySQL`
 
-**현재 작업** · 모집글 등록·조회·수정과 작성자 권한 검증을 구현하고 있습니다.
-
-**검증 계획** · 한 자리가 남았을 때 여러 명이 동시에 신청해도 한 명만 승인되는지 확인할 예정입니다. 잠금 방식별 처리량과 응답 시간을 비교하고, 모집 마감 일괄 처리와 검색 인덱스의 효과도 측정할 계획입니다.
+- **개발 중** · 모집글 등록·조회·수정 및 작성자 권한 검증
+- **검증 예정** · 동시 신청 시 정원 초과 여부와 잠금 방식별 성능 비교
 
 <details>
 <summary><strong>이전 프로젝트 4개 더 보기</strong></summary>
 
 | 프로젝트 | 담당 내용 |
 | :--- | :--- |
-| **PICKKASSO** · 2026 | 스냅 작가 매칭 서비스에서 회원가입, 로그인, 카카오 인증 및 임시 비밀번호 발급 시 이메일 일치 검증 구현 |
-| **AI 인테리어 추천** · 2024 | 사진 기반 인테리어 추천 웹 서비스의 프론트엔드 개발 · 교내 대회 은상 |
-| **강원도 관광 안내** · 2023 | 강원도 관광지를 소개하는 웹사이트 제작 |
-| **3D 좌표 변환** · 2023 | Python과 행렬 연산으로 이동·회전·확대 및 축소·전단 변환 시각화 |
+| **[PICKKASSO](https://github.com/prgrms-aibe-devcourse/AIBE5_Project2_Team9)** · 2026 | 스냅 작가 매칭 서비스에서 회원가입, 로그인, 카카오 인증 및 임시 비밀번호 발급 시 이메일 일치 검증 구현 |
+| **[AI 인테리어 추천](https://github.com/Lee1sd/RoomGenius)** · 2024 | 사진 기반 인테리어 추천 웹 서비스의 프론트엔드 개발 · 교내 대회 은상 |
+| **[강원도 관광 안내](https://github.com/Lee1sd/Gangwon-react)** · 2024 | 강원도의 계절별 즐길 거리와 지역 역사, 강원도 출신 인물을 한곳에 소개하는 웹사이트 제작 |
+| **[3D 좌표 변환](https://github.com/Lee1sd/linear-algebra-assignment-2023)** · 2023 | Python과 행렬 연산으로 이동·회전·확대 및 축소·전단 변환 시각화 |
 
 </details>
 
@@ -74,8 +72,26 @@
 **Backend**  
 ![Java](https://img.shields.io/badge/Java-25465A?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-316B68?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-316B68?style=flat-square&logo=springsecurity&logoColor=white) ![JPA](https://img.shields.io/badge/Spring_Data_JPA-316B68?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-25465A?style=flat-square&logo=mysql&logoColor=white)
 
-**Frontend**　`JavaScript` `React` `Next.js` `HTML` `CSS`  
-**Tools**　　　 `Git` `GitHub` `Figma` `VS Code`
+**Frontend**  
+![React](https://img.shields.io/badge/React-316B68?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-25465A?style=flat-square&logo=nextdotjs&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-316B68?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-316B68?style=flat-square&logo=css&logoColor=white)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-25465A?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-25465A?style=flat-square&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-316B68?style=flat-square&logo=figma&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-316B68?style=flat-square&logo=intellijidea&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-316B68?style=flat-square&logo=slack&logoColor=white)
+
+## Experience
+
+### 프로그래머스 백엔드 개발 인턴
+
+**2026.07 · 1개월**　/　4인 팀
+
+AI 모의 면접 서비스 Career Dungeon에서 이력서 업로드·목록 조회·PDF 텍스트 추출을 담당했습니다. 면접 기능 담당자와 함께 삭제된 이력서로 면접을 생성하지 못하도록 서버 검증 기준을 정했습니다.
 
 ## Education
 
